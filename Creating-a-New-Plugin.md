@@ -2,7 +2,7 @@
 
 The recommended way to create a plugin is with SwiftPM. It's up to you whether you'll want to separate your project into a library and executable or not, but for now we'll just be using a single executable. 
 
-```swift
+```
 mkdir counter-plugin
 cd counter-plugin
 swift package init --type executable
